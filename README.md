@@ -5,7 +5,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=for-the-badge)
 ![Forge](https://img.shields.io/badge/Forge-47.4.29-e04e2b?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-17-f89820?style=for-the-badge)
-![Mods](https://img.shields.io/badge/Mods-57-blue?style=for-the-badge)
+![Mods](https://img.shields.io/badge/Mods-55-blue?style=for-the-badge)
 ![RAM](https://img.shields.io/badge/RAM-4_GB-8a2be2?style=for-the-badge)
 
 ---
@@ -30,7 +30,7 @@
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `mods/` | 57 mods (`.jar`) para Forge 1.20.1 |
+| `mods/` | 55 mods (`.jar`) para Forge 1.20.1 |
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
 | `config/supplementaries-client.toml` | Configuração do **Supplementaries** (esconde o aviso do Amendments ao abrir o jogo) |
 | `Auxiliares/` | Instalador do **Forge 1.20.1-47.4.29** (e, no zip, o Java 17) |
@@ -43,7 +43,7 @@
 - 🌍 **Mundo de continentes**: *Continents* + *Terralith* + *Temperature Bands* criam massas de terra separadas por oceanos, com cerca de 100 biomas e faixas de temperatura.
 - ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga, peso do inventário e doenças.
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
-- ⛵ **Mar e terra**: navios, carroças e vagões de mercador.
+- ⛵ **Mar e terra**: navios e carroças puxadas por cavalos (carroça coberta, de carga, de toras, de gado, cupê, trenó e arado).
 - 🐄 **Pecuária**: animais com sexo, raças, genética e qualidade; criar rebanhos exige planejamento.
 - 🏰 **Nações e guerra**: territórios protegidos, grupos e pontos por tempo de jogo.
 - 🍽️ **Culinária**: o ecossistema *Farmer's Delight* com milho, frutas e muito mais.
@@ -85,8 +85,6 @@
 | Mod | Versão | Autor(es) | O que faz |
 |---|---|---|---|
 | **Small Ships** | 2.0.2 | talhanation, metroite | Navios amigáveis ao estilo vanilla |
-| **AstikorCarts Redux** | 1.2.5 | jusipat, MennoMax, pau101, talhanation | Carroças puxadas por animais (use a tecla de ação para atrelar) |
-| **Traveling Merchant Wagon** | 1.0.4 | — | Monte vagões de madeira, atrele animais e viaje com carga e companheiros |
 | **Craftable Horse Armors** | 1.20.1 | J0T0S0 | Armaduras de cavalo craftáveis |
 | **Craftable Saddles** | 1.0.0 | Cobra | Traz de volta a receita de sela |
 
@@ -102,7 +100,7 @@
 | **KG Weight** (KG重量) | 3.1.0 | Codex | Itens têm peso em kg e o total do inventário e da armadura reduz a velocidade de movimento |
 | **Inventory Lock** | 1.0.2 | — | Limita os slots de inventário no início (configurado para 18) e permite expandi-los por atributo |
 | **Naturalist** | 4.0.3 | Starfish Studios | Nova fauna com comportamentos únicos |
-| **DragN's Livestock Overhaul** | 3.9.4 | DragN0007 | Substitui os animais de fazenda e cavalos por versões com sexo, raças, genética, qualidade e rebanhos |
+| **DragN's Livestock Overhaul** | 3.9.4 | DragN0007 | Substitui os animais de fazenda e cavalos por versões com sexo, raças, genética, qualidade e rebanhos. Traz também as carroças, o arado e a roçadeira do pack |
 | **Illness, Medicine & Disease** | 11 | Minecraft65798 | Doenças geradas aleatoriamente em cada mundo, com contágio, pesquisa e curas com ervas medicinais |
 
 ### 🍽️ Culinária (família Farmer's Delight)
