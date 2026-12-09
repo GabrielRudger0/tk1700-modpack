@@ -5,7 +5,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=for-the-badge)
 ![Forge](https://img.shields.io/badge/Forge-47.4.29-e04e2b?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-17-f89820?style=for-the-badge)
-![Mods](https://img.shields.io/badge/Mods-54-blue?style=for-the-badge)
+![Mods](https://img.shields.io/badge/Mods-57-blue?style=for-the-badge)
 ![RAM](https://img.shields.io/badge/RAM-4_GB-8a2be2?style=for-the-badge)
 
 ---
@@ -30,8 +30,9 @@
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `mods/` | 54 mods (`.jar`) para Forge 1.20.1 |
+| `mods/` | 57 mods (`.jar`) para Forge 1.20.1 |
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
+| `config/supplementaries-client.toml` | Configuração do **Supplementaries** (esconde o aviso do Amendments ao abrir o jogo) |
 | `Auxiliares/` | Instalador do **Forge 1.20.1-47.4.29** (e, no zip, o Java 17) |
 | `.gitattributes` / `.gitignore` | Tratam os `.jar` como binários e ignoram os `.msi` do Java |
 
@@ -40,9 +41,10 @@
 ## 🎮 Como é a experiência
 
 - 🌍 **Mundo de continentes**: *Continents* + *Terralith* + *Temperature Bands* criam massas de terra separadas por oceanos, com cerca de 100 biomas e faixas de temperatura.
-- ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga e peso do inventário.
+- ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga, peso do inventário e doenças.
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
 - ⛵ **Mar e terra**: navios, carroças e vagões de mercador.
+- 🐄 **Pecuária**: animais com sexo, raças, genética e qualidade; criar rebanhos exige planejamento.
 - 🏰 **Nações e guerra**: territórios protegidos, grupos e pontos por tempo de jogo.
 - 🍽️ **Culinária**: o ecossistema *Farmer's Delight* com milho, frutas e muito mais.
 
@@ -100,6 +102,8 @@
 | **KG Weight** (KG重量) | 3.1.0 | Codex | Itens têm peso em kg e o total do inventário e da armadura reduz a velocidade de movimento |
 | **Inventory Lock** | 1.0.2 | — | Limita os slots de inventário no início (configurado para 18) e permite expandi-los por atributo |
 | **Naturalist** | 4.0.3 | Starfish Studios | Nova fauna com comportamentos únicos |
+| **DragN's Livestock Overhaul** | 3.9.4 | DragN0007 | Substitui os animais de fazenda e cavalos por versões com sexo, raças, genética, qualidade e rebanhos |
+| **Illness, Medicine & Disease** | 11 | Minecraft65798 | Doenças geradas aleatoriamente em cada mundo, com contágio, pesquisa e curas com ervas medicinais |
 
 ### 🍽️ Culinária (família Farmer's Delight)
 
@@ -148,6 +152,7 @@
 | **Fzzy Config** | 0.7.7 | Motor de configuração com GUI automática |
 | **MezzConfig** | 0.7.1 | Suporte leve a configuração cliente/servidor |
 | **Mysterious Mountain Lib** | 1.7.0 | Biblioteca dos mods de Syameimaru Zheng |
+| **Patchouli** | 1.20.1-85 | Livros-guia dentro do jogo (usado pelo DragN's Livestock Overhaul) |
 
 ---
 
