@@ -5,7 +5,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=for-the-badge)
 ![Forge](https://img.shields.io/badge/Forge-47.4.29-e04e2b?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-17-f89820?style=for-the-badge)
-![Mods](https://img.shields.io/badge/Mods-53-blue?style=for-the-badge)
+![Mods](https://img.shields.io/badge/Mods-54-blue?style=for-the-badge)
 ![RAM](https://img.shields.io/badge/RAM-4_GB-8a2be2?style=for-the-badge)
 
 ---
@@ -30,7 +30,7 @@
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `mods/` | 53 mods (`.jar`) para Forge 1.20.1 |
+| `mods/` | 54 mods (`.jar`) para Forge 1.20.1 |
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
 | `Auxiliares/` | Instalador do **Forge 1.20.1-47.4.29** (e, no zip, o Java 17) |
 | `.gitattributes` / `.gitignore` | Tratam os `.jar` como binários e ignoram os `.msi` do Java |
@@ -121,6 +121,7 @@
 | **Xaero's World Map** | 1.47.0 | xaero96 | Mapa em tela cheia que se desenha sozinho; complementa o minimapa |
 | **Supplementaries** | 3.1.45 | MehVahdJukaar, Plantkillable | Muitos blocos funcionais e úteis no estilo vanilla+ |
 | **Emotecraft** | 2.2.7 | KosmX | Emotes com roda de escolha rápida e emotes personalizados |
+| **Wakes** | 1.4.1 | Leclowndu93150 | Ondulações e rastros na água quando barcos, jogadores e entidades passam. MIT |
 
 ### ⚡ Desempenho
 
