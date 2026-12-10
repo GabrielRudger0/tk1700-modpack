@@ -1,6 +1,6 @@
 # ⚔️ Totalen Krieg 1700 — Modpack
 
-> Sobrevivência, comércio, exploração e guerra de nações no **século XVIII**: mosquetes, canhões, navios, carroças, estações do ano, fome, sede, temperatura e um mundo de continentes separados por oceanos.
+> Sobrevivência, comércio, exploração e guerra entre facções no **século XVIII**: mosquetes, canhões, navios, carroças, estações do ano, fome, sede, temperatura e um mundo de continentes separados por oceanos.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=for-the-badge)
 ![Forge](https://img.shields.io/badge/Forge-47.4.29-e04e2b?style=for-the-badge)
@@ -45,23 +45,23 @@
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
 - ⛵ **Mar e terra**: navios e carroças puxadas por cavalos (carroça coberta, de carga, de toras, de gado, cupê, trenó e arado).
 - 🐄 **Pecuária**: animais com sexo, raças, genética e qualidade; criar rebanhos exige planejamento.
-- 🏰 **Nações e guerra**: territórios protegidos, grupos e pontos por tempo de jogo. Compre terreno com `/tkterra` (veja abaixo).
+- 🏰 **Facções e guerra**: crie uma facção, compre um território protegido (claim) com esmeraldas, contrate recrutas e trabalhadores e conquiste terras inimigas em cerco (veja abaixo).
 - 🍽️ **Culinária**: o ecossistema *Farmer's Delight* com milho, frutas e muito mais.
 
 ---
 
-## 🏰 Comandos de território
+## 🏰 Facções, claims e guerra
 
-A compra de terreno e os outposts do menu do *Nation Addon* não funcionam nesta versão. Use estes comandos:
+Tudo é feito pelas telas dos mods **Villager Recruits** e **Villager Workers** e pago em **esmeraldas**.
 
-| Comando | O que faz |
+| O quê | Como |
 |---|---|
-| `/tkterra` | Compra o chunk onde você está, pagando **3 pontos** da sua nação. Vale em qualquer lugar, mesmo longe do seu território |
-| `/tkterra preco` | Mostra o custo do próximo chunk e os pontos da nação |
-| `/tkterra soltar` | Libera um chunk seu (os pontos não voltam) |
-| `/tkterra nome` | Suas áreas aparecem no mapa com o nome da nação. `/tkterra nome <texto>` usa outro nome |
-
-O chunk comprado fica protegido pelo *Open Parties and Claims* e aparece no mapa do Xaero.
+| **Facção** | Criar custa 10 esmeraldas; até 10 jogadores |
+| **Território (claim)** | Área de 5x5 chunks por 64 esmeraldas, com 15 por chunk extra (até 50). Protegido contra quem não é da facção. Aparece no mapa próprio do Recruits |
+| **Cerco** | 10 recrutas e 10 minutos para conquistar. Só começa com o dono do claim online |
+| **Diplomacia** | Aliado, neutro, inimigo e embargo, pela tela da facção |
+| **Recrutas** | Até 25 por jogador |
+| **Workers** | Trabalhadores contratáveis, com área de trabalho só dentro de claim da própria facção |
 
 ---
 
@@ -86,12 +86,12 @@ O chunk comprado fica protegido pelo *Open Parties and Claims* e aparece no mapa
 | **Banners** | 1.0.1 | talhanation | Estandartes com símbolos históricos, religiosos e culturais |
 | **Immersive Paintings** | 0.6.13 | Luke100000 | Use suas próprias imagens como pinturas |
 
-### 🏰 Nações, territórios e servidor
+### 🏰 Facções, claims e servidor
 
 | Mod | Versão | Autor(es) | O que faz |
 |---|---|---|---|
-| **Open Parties and Claims** | 0.34.1 | Xaero96 e colaboradores | Proteção (claim) e forceload de chunks, grupos de jogadores e controles para o dono do servidor |
-| **Nation Addon: Integrated Revamp** | 2026.1-2 | TacYEET | Mod de nações e guerra sobre o Open Parties and Claims, com sistema de pontos por tempo de jogo e integração com Valkyrien Skies, Create e ComputerCraft |
+| **Villager Recruits** | 1.15.2 | talhanation, messire, kaiserroman | Facções, diplomacia, claim de território com proteção, cerco, recrutas e mapa próprio |
+| **Villager Workers** | 2.1.0 | talhanation | Trabalhadores contratáveis (fazenda, madeira, mineração, cozinha, mercado e mais), sobre o Recruits |
 | **Simple Voice Chat** | 2.6.27 | Max Henkel | Chat de voz por proximidade |
 | **InControl** | 9.5.1 | McJty | Controle total sobre os spawns de criaturas |
 
