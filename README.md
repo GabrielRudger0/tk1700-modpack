@@ -16,10 +16,11 @@
 2. Instale o **Forge**: abra `Auxiliares\forge-1.20.1-47.4.29-installer.jar`, marque **Install client** e confirme.
    Se o arquivo não abrir, instale antes o **Java 17** (no zip ele vem em `Auxiliares`; pelo GitHub, baixe o [Temurin 17](https://adoptium.net)).
 3. Aperte `Windows + R`, digite `%appdata%\.minecraft` e abra.
-4. Copie para dentro da `.minecraft` as pastas **`mods`** e **`config`** deste pacote.
+4. Copie para dentro da `.minecraft` as pastas **`mods`**, **`config`** e **`resourcepacks`** deste pacote.
 5. No launcher: *Instalações → perfil do Forge → Mais opções*. Em **Argumentos da JVM**, use `-Xmx4G` (`-Xmx3G` se o PC tiver 8 GB).
 6. Envie seu **nick** para entrar na lista de acesso e peça o **endereço do servidor**.
-7. Na primeira entrada, esteja com a **mão vazia**. 🖐️
+7. Para ver os mods em português: no jogo, vá em *Opções → Idioma → Português (Brasil)* e em *Opções → Pacotes de recursos* ative o **TK1700 - Traducao pt-BR dos mods** (ele deve ficar acima dos outros).
+8. Na primeira entrada, esteja com a **mão vazia**. 🖐️
 
 > 🎨 Quer mais beleza visual (shaders, água, clima, sons)? Veja o pacote opcional
 > [tk1700-modpack-complementares](https://github.com/GabrielRudger0/tk1700-modpack-complementares).
@@ -31,6 +32,7 @@
 | Pasta / arquivo | Conteúdo |
 |---|---|
 | `mods/` | 55 mods (`.jar`) para Forge 1.20.1 |
+| `resourcepacks/tk1700-ptbr.zip` | Tradução **pt-BR** de ~7 mil textos dos mods que não tinham (Recruits, Workers, Tough as Nails, Smallships, KG Weight, JEI, Xaero, etc.) e o livro de guia do DragN's. Só preenche o que falta; o que já era traduzido não muda |
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
 | `config/supplementaries-client.toml` | Configuração do **Supplementaries** (esconde o aviso do Amendments ao abrir o jogo) |
 | `Auxiliares/` | Instalador do **Forge 1.20.1-47.4.29** (e, no zip, o Java 17) |
@@ -186,6 +188,7 @@ Os jogadores começam com **18 slots** (hotbar + uma fileira) e os demais ficam 
 - **O instalador do Forge não abre** → instale o Java 17.
 - **O jogo fecha ao abrir** → confira se está usando o **perfil do Forge 47.4.29** e se a pasta `mods` não tem `.jar` duplicado.
 - **Travando / pouca memória** → ajuste `-Xmx4G` (ou `-Xmx3G` em PC de 8 GB) nos argumentos da JVM.
+- **Os mods continuam em inglês** → confira se o idioma é *Português (Brasil)* e se o pacote de recursos *TK1700 - Traducao pt-BR dos mods* está ativo. Textos escritos direto no código de alguns mods não dá para traduzir assim.
 - **Não consigo entrar no servidor** → seu nick precisa estar na lista de acesso.
 
 ---
