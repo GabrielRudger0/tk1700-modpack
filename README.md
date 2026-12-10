@@ -45,8 +45,23 @@
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
 - ⛵ **Mar e terra**: navios e carroças puxadas por cavalos (carroça coberta, de carga, de toras, de gado, cupê, trenó e arado).
 - 🐄 **Pecuária**: animais com sexo, raças, genética e qualidade; criar rebanhos exige planejamento.
-- 🏰 **Nações e guerra**: territórios protegidos, grupos e pontos por tempo de jogo.
+- 🏰 **Nações e guerra**: territórios protegidos, grupos e pontos por tempo de jogo. Compre terreno com `/tkterra` (veja abaixo).
 - 🍽️ **Culinária**: o ecossistema *Farmer's Delight* com milho, frutas e muito mais.
+
+---
+
+## 🏰 Comandos de território
+
+A compra de terreno e os outposts do menu do *Nation Addon* não funcionam nesta versão. Use estes comandos:
+
+| Comando | O que faz |
+|---|---|
+| `/tkterra` | Compra o chunk onde você está, pagando **3 pontos** da sua nação. Vale em qualquer lugar, mesmo longe do seu território |
+| `/tkterra preco` | Mostra o custo do próximo chunk e os pontos da nação |
+| `/tkterra soltar` | Libera um chunk seu (os pontos não voltam) |
+| `/tkterra nome` | Suas áreas aparecem no mapa com o nome da nação. `/tkterra nome <texto>` usa outro nome |
+
+O chunk comprado fica protegido pelo *Open Parties and Claims* e aparece no mapa do Xaero.
 
 ---
 
