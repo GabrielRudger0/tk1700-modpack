@@ -5,7 +5,7 @@
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62b47a?style=for-the-badge)
 ![Forge](https://img.shields.io/badge/Forge-47.4.29-e04e2b?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-17-f89820?style=for-the-badge)
-![Mods](https://img.shields.io/badge/Mods-55-blue?style=for-the-badge)
+![Mods](https://img.shields.io/badge/Mods-56-blue?style=for-the-badge)
 ![RAM](https://img.shields.io/badge/RAM-4_GB-8a2be2?style=for-the-badge)
 
 ---
@@ -31,7 +31,7 @@
 
 | Pasta / arquivo | Conteúdo |
 |---|---|
-| `mods/` | 55 mods (`.jar`) para Forge 1.20.1 |
+| `mods/` | 56 mods (`.jar`) para Forge 1.20.1 |
 | `resourcepacks/tk1700-ptbr.zip` | Tradução **pt-BR** de ~7 mil textos dos mods que não tinham (Recruits, Workers, Tough as Nails, Smallships, KG Weight, JEI, Xaero, etc.) e o livro de guia do DragN's. Só preenche o que falta; o que já era traduzido não muda |
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
 | `config/supplementaries-client.toml` | Configuração do **Supplementaries** (esconde o aviso do Amendments ao abrir o jogo) |
@@ -42,7 +42,7 @@
 
 ## 🎮 Como é a experiência
 
-- 🌍 **Mundo de continentes**: *Continents* + *Terralith* + *Temperature Bands* criam massas de terra separadas por oceanos, com cerca de 100 biomas e faixas de temperatura.
+- 🌍 **Mundo realista**: 3 continentes e várias ilhas separados por oceanos, com cordilheiras e picos nevados raros. Equador quente no centro do mapa e frio nos dois polos: selva, savana, deserto, florestas temperadas, taiga, tundra e neve, além de pântanos, mangues e praias com coqueiros. Cerca de 100 biomas por mundo, sem os biomas de fantasia.
 - ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga, peso do inventário e doenças.
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
 - ⛵ **Mar e terra**: navios e carroças puxadas por cavalos (carroça coberta, de carga, de toras, de gado, cupê, trenó e arado).
@@ -77,6 +77,7 @@ Tudo é feito pelas telas dos mods **Villager Recruits** e **Villager Workers** 
 | **Terralith** | 2.5.4 | Stardust Labs | Quase 100 biomas novos, entre realistas e de fantasia leve, só com blocos vanilla e estruturas imersivas |
 | **Temperature Bands** | 3.0.2 | CosmicDan | Distribui os biomas em faixas repetidas de temperatura; compatível com a maioria dos mods de geração |
 | **Chunky** | 1.3.146 | pop4959 | Pré-gera chunks de forma rápida e segura (ótimo para o servidor) |
+| **Ecologics** | 2.2.7 | SameButDifferent | Coqueiros (com cocos que caem e caranguejos) e conchas na praia, nogueiras e esquilos na planície, cacto de figo no deserto e pinguins na neve |
 
 ### 🏴‍☠️ Guerra, armas e época colonial
 
