@@ -1,0 +1,39 @@
+﻿ATUALIZADOR DO MODPACK TK1700
+=============================
+
+PARA QUE SERVE
+  Deixa o seu modpack igual ao do servidor (mods, configurações e o resource pack em português), baixando só o que mudou.
+  NUNCA mexe nos seus mundos (pasta saves), no options.txt nem em outros resource packs seus.
+  O Minecraft com Forge 1.20.1 (47.4.29) já precisa estar instalado: este programa não instala o Forge.
+
+ANTES DE USAR
+  1. FECHE o Minecraft (o launcher pode ficar aberto).
+  2. Descubra a pasta do jogo (aquela que tem a pasta "mods"):
+       - Launcher oficial: aperte Win+R, digite %appdata%\.minecraft e dê Enter.
+       - CurseForge, Prism, ATLauncher etc.: abra a pasta da instância pelo próprio launcher ("Abrir pasta").
+  3. Copie AtualizadorModpack.exe e DESFAZER_ULTIMA_ATUALIZACAO.bat para essa pasta.
+     (Não rode da pasta Downloads, Área de Trabalho ou Documentos: o programa recusa.)
+
+PASSO A PASSO
+  4. Dê dois cliques em AtualizadorModpack.exe. Ele mostra a versão instalada, a disponível e o que vai mudar.
+  5. Na primeira vez ele baixa uns 90 MB. Responda:
+       "Aplicar a atualização?"                    -> S (ou Enter).
+       "Apagar os mods extras?"                    -> N (seus mods próprios ficam como estão).
+       "Remover essas versões antigas?"            -> S (evita o erro "mod duplicado").
+  6. Espere aparecer "Pronto!" e abra o jogo.
+
+IMPORTANTE
+  - Se aparecer "ATENÇÃO: o servidor está na versão X, mas aqui ficará na Y", avise o administrador antes de jogar:
+    as versões precisam ser iguais para entrar no servidor.
+  - Se o programa disser que "os arquivos estão em uso", o Minecraft ainda está aberto. Feche e tente de novo.
+
+SE O WINDOWS OU O ANTIVIRUS AVISAR
+  O programa não tem assinatura digital paga, então o Windows pode mostrar "O Windows protegeu o seu PC".
+  Clique em "Mais informações" e depois em "Executar assim mesmo". Se o antivírus bloquear, libere o arquivo
+  (ele só fala com o GitHub do TK1700 e mexe nas pastas descritas acima).
+
+SE ALGO DER ERRADO
+  - Dê dois cliques em DESFAZER_ULTIMA_ATUALIZACAO.bat: volta tudo ao que era antes da última atualização.
+  - Os arquivos trocados ou apagados ficam guardados na pasta _backup_atualizador (as 5 últimas atualizações).
+  - O programa escreve o que fez em atualizador.log. Se aparecer "ERRO", mande esse arquivo e uma foto da tela para o administrador.
+  - Se a janela fechar ou o PC desligar no meio, é só abrir o programa de novo: ele restaura sozinho e continua.

@@ -27,6 +27,19 @@
 
 ---
 
+## 🔄 Atualizar o modpack
+
+Não precisa copiar nada à mão nas próximas versões: use o **`AtualizadorModpack.exe`** (está aqui no repositório).
+
+1. Feche o Minecraft.
+2. Copie `AtualizadorModpack.exe` e `DESFAZER_ULTIMA_ATUALIZACAO.bat` para dentro da `.minecraft` (a pasta que tem `mods`).
+3. Dê **dois cliques** no `AtualizadorModpack.exe` e responda **S** quando ele perguntar. Ele baixa só o que mudou e não mexe nos seus mundos.
+4. Se algo der errado, dois cliques em `DESFAZER_ULTIMA_ATUALIZACAO.bat` volta tudo ao que era antes.
+
+Mais detalhes em [`LEIA-ME_ATUALIZADOR.txt`](LEIA-ME_ATUALIZADOR.txt). O Windows pode avisar "protegeu o seu PC" (o programa não tem assinatura paga): *Mais informações → Executar assim mesmo*.
+
+---
+
 ## 📦 O que tem no repositório
 
 | Pasta / arquivo | Conteúdo |
@@ -36,6 +49,7 @@
 | `config/inventory_lock-common.toml` | Configuração do **Inventory Lock** (começa com 18 slots liberados) |
 | `config/supplementaries-client.toml` | Configuração do **Supplementaries** (esconde o aviso do Amendments ao abrir o jogo) |
 | `Auxiliares/` | Instalador do **Forge 1.20.1-47.4.29** (e, no zip, o Java 17) |
+| `AtualizadorModpack.exe` | Atualizador do modpack (dois cliques; baixa só o que mudou). Vem com `DESFAZER_ULTIMA_ATUALIZACAO.bat` e `LEIA-ME_ATUALIZADOR.txt` |
 | `.gitattributes` / `.gitignore` | Tratam os `.jar` como binários e ignoram os `.msi` do Java |
 
 ---
