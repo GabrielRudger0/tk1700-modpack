@@ -57,7 +57,7 @@ Mais detalhes em [`LEIA-ME_ATUALIZADOR.txt`](LEIA-ME_ATUALIZADOR.txt). O Windows
 ## 🎮 Como é a experiência
 
 - 🌍 **Mundo realista**: 3 continentes e várias ilhas separados por oceanos, com cordilheiras e picos nevados raros. Equador quente no centro do mapa e frio nos dois polos: selva, savana, deserto, florestas temperadas, taiga, tundra e neve, além de pântanos, mangues e praias com coqueiros. Cerca de 100 biomas por mundo, sem os biomas de fantasia.
-- ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga, peso do inventário e doenças.
+- ❄️ **Sobrevivência de verdade**: estações do ano, temperatura corporal, sede, comida que estraga e peso do inventário.
 - 🏴‍☠️ **Era das armas de pólvora**: mosquetes, pistolas e canhões.
 - ⛵ **Mar e terra**: navios e carroças puxadas por cavalos (carroça coberta, de carga, de toras, de gado, cupê, trenó e arado).
 - 🐄 **Pecuária**: animais com sexo, raças, genética e qualidade; criar rebanhos exige planejamento.
@@ -133,7 +133,6 @@ Tudo é feito pelas telas dos mods **Villager Recruits** e **Villager Workers** 
 | **Inventory Lock** | 1.0.2 | — | Limita os slots de inventário no início (configurado para 18) e permite expandi-los por atributo |
 | **Naturalist** | 4.0.3 | Starfish Studios | Nova fauna com comportamentos únicos |
 | **DragN's Livestock Overhaul** | 3.9.4 | DragN0007 | Substitui os animais de fazenda e cavalos por versões com sexo, raças, genética, qualidade e rebanhos. Traz também as carroças, o arado e a roçadeira do pack |
-| **Illness, Medicine & Disease** | 11 | Minecraft65798 | Doenças geradas aleatoriamente em cada mundo, com contágio, pesquisa e curas com ervas medicinais |
 
 ### 🍽️ Culinária (família Farmer's Delight)
 
